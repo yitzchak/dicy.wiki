@@ -1,3 +1,6 @@
 Welcome to the DiCy wiki!
 
-[[_TOC_]]
+## Packages
+
+* [[PythonTeX]]
+* [[SageTeX]]
